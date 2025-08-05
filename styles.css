@@ -1,0 +1,39 @@
+body{
+    background-color:rgb(3, 6, 35);
+    font-family: Arial, sans-serif;
+}
+.title{
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-weight: 900;
+    color: white;
+}
+.container{
+    padding: 5%;
+    background-color: white;
+    margin: 0 25%;
+    border-radius: 20px;
+    border-bottom: rgb(213, 190, 235);
+}
+.my-button{
+    padding: 3% 6%;
+    border-radius: 25px;
+    color: black;
+    background-color: rgb(213, 190, 235);
+    margin-top:3%
+}
+.my-input{
+    text-align: center;
+    padding: 3% 18%;
+    border-radius: 8px;
+    border-bottom: rgb(213, 190, 235) solid 2px;
+    margin-right: 2%;
+}
+.container-box{
+    padding: 5% 5% 0;
+}
+.result{
+    text-align: center;
+    font-weight: bold;
+    color: black;
+}
